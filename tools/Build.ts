@@ -15,13 +15,6 @@ const REPO_ROOT = path.join(import.meta.dirname, "..")
 
 const PROJECTS: Project[] = [
 	{
-		path: path.join(REPO_ROOT, "projects/website"),
-		type: "webapp",
-		// Only serves the built site, so dev needs just Vite
-		server: {entry: "server/Server.ts", dev: false},
-		deploy: {type: "fly", domains: ["dvdzkwsk.com", "www.dvdzkwsk.com"]},
-	},
-	{
 		path: path.join(REPO_ROOT, "projects/khl"),
 		type: "webapp",
 		// The server serves the app and /api from one process (see fly.toml)

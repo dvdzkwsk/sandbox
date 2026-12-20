@@ -121,34 +121,6 @@ importers:
         specifier: ^4.6.7
         version: 4.6.7
 
-  projects/website:
-    dependencies:
-      '@dvdzkwsk/logger':
-        specifier: workspace:*
-        version: link:../../pkg/logger
-      '@dvdzkwsk/util':
-        specifier: workspace:*
-        version: link:../../pkg/util
-    devDependencies:
-      history:
-        specifier: ^5.3.0
-        version: 5.3.0
-      react:
-        specifier: ^19.1.1
-        version: 19.3.0
-      react-dom:
-        specifier: ^19.1.1
-        version: 19.3.0(react@19.3.0)
-      react-helmet:
-        specifier: ^6.1.0
-        version: 6.1.0(react@19.3.0)
-      vite:
-        specifier: ^7.1.5
-        version: 7.3.7(@types/node@25.9.9)(jiti@2.7.0)(yaml@2.9.1)
-      zod:
-        specifier: ^4.3.6
-        version: 4.6.7
-
 packages:
 
   '@babel/runtime@7.29.10':
